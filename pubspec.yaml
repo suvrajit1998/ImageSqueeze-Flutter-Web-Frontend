@@ -1,0 +1,44 @@
+name: image_squeeze
+description: ImageSqueeze - Smart image compression platform
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # HTTP
+  dio: ^5.4.3+1
+  
+  # State management
+  provider: ^6.1.2
+  
+  # File picking
+  file_picker: ^8.0.3
+  
+  # Image handling
+  cached_network_image: ^3.3.1
+  
+  # Local storage (auth token)
+  shared_preferences: ^2.2.3
+  
+  # UI extras
+  dotted_border: ^2.1.0
+  fl_chart: ^0.68.0
+  shimmer: ^3.0.0
+  
+  # Utils
+  intl: ^0.19.0
+  url_launcher: ^6.2.6
+  google_fonts: ^8.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
