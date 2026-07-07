@@ -1,0 +1,11 @@
+{
+  "name": "ImageSqueeze",
+  "short_name": "ImageSqueeze",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0B1020",
+  "theme_color": "#7C3AED",
+  "description": "Smart image compression platform",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
